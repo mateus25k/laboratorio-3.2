@@ -189,6 +189,9 @@ ecored-oracle/
 └── .dockerignore
 ```
 
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/91ae98e4-3643-45ec-81c5-69225ac6f942" />
+
+
 `frontend/` contiene la interfaz; `app.py` contiene el backend; `requirements.txt` contiene las dependencias. No se requiere programar el frontend ni el backend.
 
 ## Fase 3. Configurar la conexión a Oracle
@@ -235,6 +238,10 @@ Abre http://localhost:5000/api/estado. El resultado esperado es:
 ```
 
 Si falla, verifica la IP autorizada, el estado Available, la cadena TLS y las credenciales.
+
+
+<img width="430" height="139" alt="image" src="https://github.com/user-attachments/assets/a185c1d2-1716-4344-aff4-dc21a5b7e501" />
+
 
 ### Paso 4.3. Registrar una empresa
 
@@ -318,11 +325,22 @@ En **Images** comprueba que aparezca `ecored-oracle:v1`.
 docker run -d --name ecored-container -p 127.0.0.1:8080:5000 --env-file .env ecored-oracle:v1
 ```
 
+
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/29426d59-d8b8-43c4-b2fa-c74bdb5c8b33" />
+
+
+
+
+
 `-p` conecta el puerto 8080 local con el 5000 del contenedor. `--env-file` proporciona las variables de conexión sin incorporarlas a la imagen. En Docker Desktop selecciona **Containers** y comprueba el estado del contenedor.
 
 ### Paso 5.4. Probar la aplicación
 
 Abre http://localhost:8080. Ingresa con el acceso simulado, comprueba los registros existentes y registra otra empresa y otro material. Verifica los nuevos datos en Oracle con las consultas del paso 4.5.
+
+
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/c60b97aa-9bbd-4311-8d03-2aecaf4bd8d9" />
+
 
 ### Paso 5.5. Comprobar la persistencia de los datos
 
